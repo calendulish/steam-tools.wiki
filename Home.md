@@ -12,7 +12,7 @@ Steam-tools are some useful tools for use with Steam Client and some related web
 * [fake-steam-app](https://github.com/ShyPixie/steam-tools/wiki/fake-steam-app.py): Create a fake steam app with the gameID param.
 
 ## Instalation:
-You don't need. Download from latest [release](https://github.com/ShyPixie/steam-tools/releases) and run.
+You don't need. Download latest [release](https://github.com/ShyPixie/steam-tools/releases) and run.
 
 ## Building from source:
 You don't need 
