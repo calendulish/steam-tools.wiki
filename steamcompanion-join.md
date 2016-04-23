@@ -16,6 +16,10 @@ Base configuration (ALL is set automagically, change at your own risk):
 # Type for list search, it's optional, multiple items possible.
 typeList = main, wishlist, single, raffle, <game name>
 
+# Set timers to wait points arrival
+minTime = 7000
+maxTime = 7300
+
 # Chrome/Chromium profile to catch cookies from 
 # (can be Default, Profile 1, Profile 2...)
 chromeProfile = Default
