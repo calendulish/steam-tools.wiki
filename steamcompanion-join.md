@@ -1,4 +1,33 @@
 # steamcompanion-join
 Useful tool to auto-join on giveways from <https://steamcompanion.com/gifts/>
 
-![Work in progress](http://acidhub.click/imghp/Diversas/wip.jpg)
+## How to use
+Execute "steamcompanion-join"
+This should use your cookies from Google Chrome/Chromium to sign-in. 
+It's easy.
+
+## Configuration
+Base configuration (ALL automatic, change at your own risk):
+
+```
+[Config]
+
+# Type for list search, optional, multiple items possible.
+typeList = main, wishlist, single, raffle, <game name>
+
+# Chrome/Chromium profile to catch cookies from (can be Default, Profile 1, Profile 2...)
+chromeProfile = Default
+
+[Cookies]
+
+usert = XXXXXXXXXXXXXXXXXX
+userc = XXXXXXXXXXXXXXXXXX
+userid = XXXXXXXXXXXXXXXXXX
+PHPSESSID = XXXXXXXXXXXXXXXXXXXXXXXX
+
+[Debug]
+
+# Boolean
+IntegrityCheck = False
+DryRun = False
+```
