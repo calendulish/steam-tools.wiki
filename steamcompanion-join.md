@@ -15,7 +15,8 @@ Base configuration (ALL automatic, change at your own risk):
 # Type for list search, optional, multiple items possible.
 typeList = main, wishlist, single, raffle, <game name>
 
-# Chrome/Chromium profile to catch cookies from (can be Default, Profile 1, Profile 2...)
+# Chrome/Chromium profile to catch cookies from 
+# (can be Default, Profile 1, Profile 2...)
 chromeProfile = Default
 
 [Cookies]
