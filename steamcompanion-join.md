@@ -8,12 +8,12 @@ Just run `steamcompanion-join`
      If you don't use Google Chrome/Chromium, see **Configuration** session below.
 
 ## Configuration
-Base configuration (ALL automatic, change at your own risk):
+Base configuration (ALL is set automagically, change at your own risk):
 
 ```
 [Config]
 
-# Type for list search, optional, multiple items possible.
+# Type for list search, it's optional, multiple items possible.
 typeList = main, wishlist, single, raffle, <game name>
 
 # Chrome/Chromium profile to catch cookies from 
