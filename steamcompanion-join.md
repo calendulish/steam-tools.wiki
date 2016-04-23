@@ -4,7 +4,8 @@ Useful tool to auto-join on giveways from <https://steamcompanion.com/gifts/>
 ## How to use
 Just run `steamcompanion-join`   
      This should use your cookies from Google Chrome/Chromium to sign-in.     
-     It's easy.
+     It's easy.    
+     If you don't use Google Chrome/Chromium, see **Configuration** session below.
 
 ## Configuration
 Base configuration (ALL automatic, change at your own risk):
