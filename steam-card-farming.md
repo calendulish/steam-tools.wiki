@@ -31,6 +31,5 @@ chromeProfile = Default
 [Debug]
 
 # Boolean
-IntegrityCheck = False
 DryRun = False
 ```
