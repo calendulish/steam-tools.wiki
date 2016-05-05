@@ -34,6 +34,5 @@ PHPSESSID = XXXXXXXXXXXXXXXXXXXXXXXX
 [Debug]
 
 # Boolean
-IntegrityCheck = False
 DryRun = False
 ```
