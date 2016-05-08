@@ -29,6 +29,10 @@ PHPSESSID = XXXXXXXXXXXXXXXXXXXXXXXX
 
 [Debug]
 
+# Verbose level in the logfile
+# (can be critical,error,info,warning,verbose,debug,trace)
+logFileLevel = verbose
+
 # Boolean
 DryRun = False
 ```
