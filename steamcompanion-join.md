@@ -13,8 +13,13 @@ Base configuration (ALL is set automagically, change at your own risk):
 ```
 [Config]
 
-# Type for list search, it's optional, multiple items possible.
+# Type for list search. Multiple items is supported.
 typeList = main, wishlist, single, raffle, <game name>
+
+# The number of pages to access for each type. (see typeList above)
+# Note: If the number is much big, all points will be spent
+# before going through all items in your typeList.
+maxPages = 5
 
 # Set timers to wait points arrival
 minTime = 7000
@@ -32,6 +37,10 @@ userid = XXXXXXXXXXXXXXXXXX
 PHPSESSID = XXXXXXXXXXXXXXXXXXXXXXXX
 
 [Debug]
+
+# Verbose level in the logfile
+# (can be critical,error,info,warning,verbose,debug,trace)
+logFileLevel = verbose
 
 # Boolean
 DryRun = False
