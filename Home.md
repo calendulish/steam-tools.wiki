@@ -2,6 +2,9 @@
 
 Steam-tools are some useful tools for use with Steam Client and some related websites.
 
+WIKI IS OUT OF DATA. WILL BE UPDATED SOON.
+--------------
+
 ***
 
 ## This include:
